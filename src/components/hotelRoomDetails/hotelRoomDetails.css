@@ -1,0 +1,261 @@
+.hotel-details-page {
+  background: var(--white-color);
+  min-height: 100vh;
+}
+
+
+
+.hotel-details-card {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Hotel Image */
+
+.hotel-banner {
+  width: 100%;
+  height: 380px;
+  overflow: hidden;
+}
+
+.hotel-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Main Content */
+
+.hotel-content {
+  padding: 30px;
+}
+
+.hotel-content h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--primary-color);
+  
+}
+
+.hotel-location {
+  color: var(--primary-color);
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.hotel-status {
+  font-size: 13px;
+}
+
+.rating {
+  background: var(--background-color);
+  color: var(--secondary-color);
+  padding: 7px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+/* Room Description */
+
+.room-heading {
+  font-size: 23px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.section-title {
+  font-size: 19px;
+  font-weight: 650;
+  margin: 22px 0 15px;
+  color: #222;
+}
+
+.hotel-description {
+  color: #777;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.hotel-address {
+  color: black;
+  font-size: 16px;
+}
+
+/* Room Information */
+
+.room-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.room-info-grid div {
+  background: var(--background-color);
+  padding: 20px 10px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.room-info-grid span {
+  font-size: 25px;
+  color: var(--secondary-color);
+}
+
+.room-info-grid h6 {
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #444;
+}
+
+/* Amenities and Facilities */
+
+.amenities-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.amenity {
+  color: #555;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.amenity svg {
+  font-size: 21px;
+  flex-shrink: 0;
+}
+
+/* Highlights */
+
+.highlight {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+/* Booking Card - Right Side */
+
+.booking-card {
+  background: #fff;
+  padding: 25px;
+  border: 1px solid #e9e9e9;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+
+  position: sticky;
+  top: 20px;
+}
+
+.booking-price h2 {
+  color: var(--primary-color);
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.booking-price p {
+  color: black;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.booking-card label {
+  font-weight: 600;
+  font-size: 14px;
+  color: #444;
+}
+
+.booking-card .form-control {
+  padding: 11px;
+  border-radius: 7px;
+  font-size: 14px;
+}
+
+.booking-card .form-control:focus {
+  border-color: var(--secondary-color);
+  box-shadow: 0 0 0 0.15rem rgba(37, 99, 235, 0.15);
+}
+
+/* Book Button */
+
+.book-button {
+  background: var(--primary-color);
+  color: var(--white-color);
+  border: none;
+  padding: 13px;
+  border-radius: 7px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.book-button:hover {
+  background: var(--secondary-color);
+}
+
+/* Check-in / Check-out */
+
+.check-time {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.check-time p {
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.check-time h6 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Responsive Design */
+
+@media (max-width: 991px) {
+  .booking-card {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .hotel-details-page {
+    padding: 20px 12px !important;
+  }
+
+  .hotel-content {
+    padding: 18px;
+  }
+
+  .hotel-banner {
+    height: 240px;
+  }
+
+  .hotel-content h2 {
+    font-size: 23px;
+  }
+
+  .room-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .amenities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-card {
+    padding: 18px;
+  }
+}

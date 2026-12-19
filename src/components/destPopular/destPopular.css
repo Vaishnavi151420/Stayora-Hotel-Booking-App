@@ -1,0 +1,11 @@
+.custom-card {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 3fr));
+    gap: 50px;
+    
+}
+
+.custom-card .destination-card {
+    width: 100%;
+}
+

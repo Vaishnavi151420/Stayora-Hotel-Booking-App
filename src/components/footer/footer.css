@@ -1,0 +1,13 @@
+.footer {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+.footer h3,
+.footer h5 {
+    color: var(--secondary-color);
+}
+
+.footer p {
+    color: var(--white-color);
+}

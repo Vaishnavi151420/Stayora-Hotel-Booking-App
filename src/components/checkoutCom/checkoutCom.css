@@ -1,0 +1,185 @@
+
+.checkout-container {
+  min-height: 70vh;
+}
+
+.checkout-title {
+  color: var(--primary-color);
+  font-weight: 700;
+}
+
+.checkout-card {
+  background: white;
+  border: 1px solid #E8E2D7;
+  border-radius: 12px;
+  padding: 25px;
+  height: 100%;
+}
+
+
+.checkout-card1 {
+  background: white;
+  border: 1px solid #E8E2D7;
+  border-radius: 12px;
+  padding: 25px;
+  height: 55%;
+}
+
+
+.checkout-card h4 {
+  color: var(--primary-color);
+  font-size: 21px;
+  font-weight: 650;
+  margin-bottom: 20px;
+}
+
+.checkout-card .form-label {
+  font-weight: 500;
+  color: #252B2A;
+}
+
+.checkout-card .form-control {
+  padding: 11px;
+  border: 1px solid #E8E2D7;
+}
+
+.checkout-card .form-control:focus {
+  border-color: var(--secondary-color);
+  box-shadow: 0 0 0 0.15rem rgba(212, 166, 74, 0.2);
+}
+
+.stay-details {
+  background: #FAF8F2;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.stay-details h6 {
+  color: var(--primary-color);
+  font-weight: 650;
+  margin-bottom: 5px;
+}
+
+.stay-details p {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.stay-info {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.stay-info span {
+  color: #777;
+}
+
+.stay-info strong {
+  color: #252B2A;
+}
+
+.summary-hotel {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.summary-hotel img {
+  width: 95px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.summary-hotel h6 {
+  color: var(--primary-color);
+  font-weight: 650;
+  margin-bottom: 5px;
+}
+
+.summary-hotel p {
+  color: #777;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.summary-hotel small {
+  color: #777;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+.total-row {
+  color: var(--primary-color);
+  margin-bottom: 5px;
+}
+
+.checkout-btn {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 12px 20px;
+  font-weight: 600;
+  border: none;
+  transition: 0.3s;
+}
+
+.checkout-btn:hover {
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+}
+
+.success-card {
+  max-width: 550px;
+  margin: 70px auto;
+  padding: 45px 30px;
+  border-radius: 15px;
+  background: white;
+}
+
+.success-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: #e5f5e9;
+  color: #198754;
+  font-size: 40px;
+  line-height: 65px;
+}
+
+.success-card h2 {
+  color: var(--primary-color);
+  font-weight: 700;
+}
+
+.success-card p {
+  color: #777;
+  margin: 15px 0;
+}
+
+.success-total {
+  color: var(--primary-color);
+  font-weight: 700;
+}
+
+@media (max-width: 576px) {
+  .checkout-card {
+    padding: 18px;
+  }
+
+  .summary-hotel img {
+    width: 80px;
+    height: 70px;
+  }
+}

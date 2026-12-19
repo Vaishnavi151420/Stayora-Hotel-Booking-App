@@ -1,0 +1,55 @@
+.hotel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 21fr));
+  gap: 10px;
+}
+
+.custom-btn {
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  width: 100%;
+}
+
+.custom-btn:hover {
+  background-color: var(--secondary-color);
+}
+
+/* Filter remains sticky */
+.filter-sidebar {
+  position: sticky;
+  top: 20px;
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+}
+
+/* Only hotel section scrolls */
+.hotel-grid {
+  height: calc(100vh - 120px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 10px;
+}
+
+/* Optional: Hide scrollbar */
+.hotel-grid {
+  scrollbar-width: none;
+}
+
+.hotel-grid::-webkit-scrollbar {
+  display: none;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+  .hotel-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .hotel-grid {
+    grid-template-columns: 1fr;
+  }
+}

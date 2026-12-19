@@ -1,0 +1,138 @@
+.cart-page {
+  background: white;
+  min-height: 100vh;
+}
+
+.cart-page h2 {
+  font-weight: 700;
+  color: #222;
+}
+
+.cart-card,
+.cart-summary,
+.checkout-card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+.cart-image {
+  width: 200px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.cart-details h4 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.cart-details p {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.cart-price {
+  color: var(--primary-color);
+  font-weight: 700;
+}
+
+.quantity-box {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+.quantity-box button {
+  border: none;
+  background: #f5f6fa;
+  padding: 7px 15px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.quantity-box span {
+  padding: 7px 15px;
+  font-weight: 600;
+}
+
+.remove-btn {
+  border: none;
+  background: transparent;
+  color: #dc3545;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cart-summary h4,
+.checkout-card h4 {
+  font-size: 19px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 16px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.total-row {
+  color: #222;
+  margin-top: 20px;
+}
+
+.total-row h4 {
+  margin: 0;
+}
+
+.summary-total {
+  color: #2563eb;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.checkout-btn {
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 13px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.checkout-btn:hover:not(:disabled) {
+  background: var(--secondary-color);
+}
+
+.checkout-btn:disabled {
+  background: #999;
+  cursor: not-allowed;
+}
+
+.checkout-card {
+  position: sticky;
+  top: 20px;
+}
+
+@media (max-width: 768px) {
+  .cart-image {
+    width: 100%;
+    height: 220px;
+  }
+
+  .cart-details {
+    width: 100%;
+  }
+
+  .checkout-card {
+    position: static;
+  }
+}

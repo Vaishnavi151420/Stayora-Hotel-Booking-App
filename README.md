@@ -1,16 +1,104 @@
-# React + Vite
+# Stayora – Hotel Booking Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Stayora is a hotel booking web application built using React and Vite. It provides a user-friendly interface to explore destinations, browse hotels, view room details, and manage bookings.
 
-Currently, two official plugins are available:
+## Tech Stack
+- **Frontend:** React.js, JavaScript
+- **Build Tool:** Vite
+- **Styling:** HTML, CSS, Bootstrap 5
+- **Routing:** React Router DOM
+- **Forms & Validation:** Formik, Yup
+- **Icons:** React Icons
+- **State Management:** React Context API
+- **API Integration:** Axios / Fetch API
+- **Mock Backend:** JSON Server
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Prerequisites
 
-## React Compiler
+Before running the project, make sure you have installed:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [Node.js](https://nodejs.org/) (LTS version recommended)
+- npm (comes with Node.js)
+- Git
 
-## Expanding the ESLint configuration
+Verify the installation:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+node -v
+npm -v
+```
+
+## Installation & Setup
+## Installation & Setup
+
+**1. Clone the repository**
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+**2. Navigate to the project folder**
+
+```bash
+cd Stayora
+```
+
+**3. Install all project dependencies**
+
+```bash
+npm install
+```
+
+This installs all dependencies listed in `package.json`.
+
+**4. Install required packages (only if they are not already included in package.json)**
+
+```bash
+npm install react-router-dom bootstrap axios formik yup
+```
+
+**5. Install React Icons**
+
+```bash
+npm install react-icons
+```
+
+**6. Install Chatbot dependencies (if used in the project)**
+
+```bash
+npm install @chatscope/chat-ui-kit-react @chatscope/chat-ui-kit-styles
+```
+
+**7. Install JSON Server**
+
+```bash
+npm install -D json-server
+```
+
+**8. Start the JSON Server**
+
+```bash
+npx json-server db.json --port 3000
+```
+
+**9. Start the React development server**
+
+Open another terminal in the project folder:
+
+```bash
+npm run dev
+```
+
+The application will run at:
+
+```text
+http://localhost:5173/
+```
+
+JSON Server will run at:
+
+```text
+http://localhost:3000/
+```
+
+Keep both terminals running while using the application.

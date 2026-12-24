@@ -1,4 +1,6 @@
-import { room_list } from "../../assets/assests";
+
+import { useEffect, useState } from "react";
+import { hotelApi } from "../../api/hotelApi";
 import "./hotelRoomDetails.css";
 
 import { MdPeople } from "react-icons/md";
@@ -6,6 +8,7 @@ import { FaBed } from "react-icons/fa6";
 import { TfiRulerAlt2 } from "react-icons/tfi";
 import { TiTick } from "react-icons/ti";
 import { IoLocationOutline } from "react-icons/io5";
+
 import { useFormik } from "formik";
 import { useNavigate, useParams } from "react-router-dom";
 
@@ -13,11 +16,29 @@ export default function HotelRoomDetials() {
   const { id } = useParams();
   const navigate = useNavigate();
 
-  const hotel = room_list.find((e) => e.id == id);
+  const [roomList, setRoomList] = useState([]);
+  const [loading, setLoading] = useState(true);
 
-  if (!hotel) {
-    return <h2 className="container mt-5">Hotel not found!</h2>;
+  // Fetch room details from API
+  useEffect(() => {
+    fetchData();
+  }, []);
+
+  async function fetchData() {
+    try {
+      const response = await hotelApi.get("/room_list");
+      setRoomList(response.data);
+    } catch (error) {
+      console.log(error);
+    } finally {
+      setLoading(false);
+    }
   }
+
+  // Find selected hotel using URL id
+  const hotel = roomList.find((e) => e.id === id);
+
+  // Formik
   const { values, handleChange, handleSubmit } = useFormik({
     initialValues: {
       Checkin: "",
@@ -48,7 +69,7 @@ export default function HotelRoomDetials() {
     navigate("/cart");
   }
 
-  function handleBagdeColor(status) {
+  function handleBadgeColor(status) {
     if (status === "Popular") {
       return "success";
     } else if (status === "Top Rated") {
@@ -58,15 +79,27 @@ export default function HotelRoomDetials() {
     }
   }
 
+  // Loading state
+  if (loading) {
+    return <h3 className="container mt-5">Loading hotel details...</h3>;
+  }
+
+  // Hotel not found
+  if (!hotel) {
+    return <h2 className="container mt-5">Hotel not found!</h2>;
+  }
+
   return (
     <div className="hotel-details-page container py-4">
       <div className="hotel-details-card">
+
         {/* Hotel Image */}
         <div className="hotel-banner">
           <img src={hotel.img} alt={hotel.hotelName} />
         </div>
 
         <div className="hotel-content">
+
           {/* Hotel Name and Location */}
           <div className="d-flex justify-content-between align-items-start flex-wrap">
             <div>
@@ -79,7 +112,7 @@ export default function HotelRoomDetials() {
             </div>
 
             <span
-              className={`badge bg-${handleBagdeColor(hotel.status)} p-2 px-3 rounded-pill`}
+              className={`badge bg-${handleBadgeColor(hotel.status)} p-2 px-3 rounded-pill`}
             >
               {hotel.status}
             </span>
@@ -94,6 +127,7 @@ export default function HotelRoomDetials() {
           <hr />
 
           <div className="row g-4">
+
             {/* LEFT SIDE */}
             <div className="col-lg-8">
               <h3 className="room-heading">{hotel.name}</h3>
@@ -104,23 +138,17 @@ export default function HotelRoomDetials() {
               {/* Room Information */}
               <div className="room-info-grid">
                 <div>
-                  <span>
-                    <MdPeople />
-                  </span>
+                  <span><MdPeople /></span>
                   <h6>{hotel.guests} Guests</h6>
                 </div>
 
                 <div>
-                  <span>
-                    <FaBed />
-                  </span>
+                  <span><FaBed /></span>
                   <h6>{hotel.beds}</h6>
                 </div>
 
                 <div>
-                  <span>
-                    <TfiRulerAlt2 />
-                  </span>
+                  <span><TfiRulerAlt2 /></span>
                   <h6>{hotel.roomSize}</h6>
                 </div>
               </div>
@@ -174,6 +202,7 @@ export default function HotelRoomDetials() {
             {/* RIGHT SIDE - BOOKING FORM */}
             <div className="col-lg-4">
               <form className="booking-card" onSubmit={handleSubmit}>
+
                 <div className="booking-price">
                   <h2>{hotel.price}</h2>
                   <p>Per night</p>
@@ -206,7 +235,7 @@ export default function HotelRoomDetials() {
                     min={
                       values.Checkin
                         ? new Date(
-                            new Date(values.Checkin).getTime() + 86400000,
+                            new Date(values.Checkin).getTime() + 86400000
                           )
                             .toISOString()
                             .split("T")[0]
@@ -234,6 +263,7 @@ export default function HotelRoomDetials() {
                     <h6>{hotel.checkOut}</h6>
                   </div>
                 </div>
+
               </form>
             </div>
           </div>

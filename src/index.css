@@ -3,6 +3,10 @@
 @import url("https://fonts.googleapis.com/css2?family=Niconne&display=swap");
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
 
+
+
+
+
 :root {
   --primary-color: #062b36;
   --secondary-color: #d4a64a;
@@ -12,7 +16,7 @@
   --border-color: #e8e2d7;
 
   /* Fonts */
-  --heading-font: "Cormorant Infant", serif;
+  --heading-font:  "Times New Roman", Times, serif;
   --secondary-font: "EB Garamond", serif;
   --primary-font: "Outfit", sans-serif;
   --logo-font: "Niconne", cursive;
@@ -28,7 +32,6 @@
 }
 
 h2 {
-  font-family: var(--secondary-font);
   font-weight: 500 !important;
 }
 

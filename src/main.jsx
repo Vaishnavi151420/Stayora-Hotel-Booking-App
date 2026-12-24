@@ -15,6 +15,7 @@ import CartCard from "./components/cartCard/CartCard.jsx";
 import Destination from "./page/destination/Destination.jsx";
 import WishList from "./page/wishlist/Wishlist.jsx";
 import Checkout from "./components/checkoutCom/CheckoutCom.jsx";
+import DestinationDetails from "./components/destinationDetails/DestinationDetails.jsx";
 
 const routes = createBrowserRouter([
   {
@@ -52,7 +53,11 @@ const routes = createBrowserRouter([
       {
         path: "/checkout",
         element: <Checkout />,
-      },
+      }, 
+      {
+        path:"/destinationdetails/:id",
+        element:<DestinationDetails/>
+      }
     ],
   },
 ]);

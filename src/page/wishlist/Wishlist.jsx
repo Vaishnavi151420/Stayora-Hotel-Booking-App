@@ -1,17 +1,46 @@
-import { room_list } from "../../assets/assests";
 import "./wishlist.css";
-import { useState } from "react";
-import { useNavigate, useParams } from "react-router-dom";
+import { useState, useEffect } from "react";
+import { useNavigate } from "react-router-dom";
+import { hotelApi } from "../../api/hotelApi";
 
 export default function Wishlist() {
-  const [wishlist, setWishlist] = useState(() => {
-    const saved = JSON.parse(localStorage.getItem("wishlist")) || [];
-    return room_list.filter((hotel) => saved.includes(hotel.id));
-  });
+  const [wishlist, setWishlist] = useState([]);
+  const [roomList, setRoomList] = useState([]);
+  const [loading, setLoading] = useState(true);
 
+  const navigate = useNavigate();
 
+  // Fetch hotel data from backend
+  useEffect(() => {
+    fetchData();
+  }, []);
+
+  async function fetchData() {
+    try {
+      const response = await hotelApi.get("/room_list");
+
+      setRoomList(response.data);
+
+      // Get saved wishlist IDs from localStorage
+      const saved = JSON.parse(localStorage.getItem("wishlist")) || [];
+
+      // Filter hotels using saved IDs
+      const wishlistData = response.data.filter((hotel) =>
+        saved.includes(hotel.id)
+      );
+
+      setWishlist(wishlistData);
+    } catch (error) {
+      console.log("Error fetching wishlist:", error);
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  // Move hotel to cart
   function moveToCart(hotel) {
     let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
     const existing = cart.find((item) => item.id === hotel.id);
 
     if (existing) {
@@ -19,19 +48,30 @@ export default function Wishlist() {
     } else {
       cart.push({ ...hotel, quantity: 1 });
     }
+
     localStorage.setItem("cart", JSON.stringify(cart));
+
     removeWishlist(hotel.id);
+
     navigate("/cart");
   }
-  
 
+  // Remove hotel from wishlist
   function removeWishlist(id) {
-    const updatedWishlist = wishlist.filter((hotel) => hotel.id !== id);
+    const updatedWishlist = wishlist.filter(
+      (hotel) => hotel.id !== id
+    );
+
     setWishlist(updatedWishlist);
+
     localStorage.setItem(
       "wishlist",
-      JSON.stringify(updatedWishlist.map((hotel) => hotel.id)),
+      JSON.stringify(updatedWishlist.map((hotel) => hotel.id))
     );
+  }
+
+  if (loading) {
+    return <h3 className="container mt-5">Loading wishlist...</h3>;
   }
 
   return (
@@ -45,7 +85,11 @@ export default function Wishlist() {
           <div className="card wishlist-card mb-4" key={e.id}>
             <div className="row g-0 align-items-center">
               <div className="col-md-3">
-                <img src={e.img} alt={e.name} className="wishlist-img" />
+                <img
+                  src={e.img}
+                  alt={e.name}
+                  className="wishlist-img"
+                />
               </div>
 
               <div className="col-md-6">

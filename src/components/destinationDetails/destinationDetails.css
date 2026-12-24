@@ -1,0 +1,560 @@
+
+
+/* =====================================
+   DESTINATION HERO VARIANT
+===================================== */
+
+.destination-details-hero .hero--destination {
+  height: 580px;
+}
+
+.destination-details-hero .hero--destination .hero__overlay {
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.65) 0%,
+    rgba(0, 0, 0, 0.35) 55%,
+    rgba(0, 0, 0, 0.12) 100%
+  );
+}
+
+.destination-details-hero .hero--destination .hero__content {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.destination-details-hero .hero--destination .hero__content h1 {
+  font-size: clamp(60px, 8vw, 100px);
+}
+
+.destination-details-hero .hero--destination .hero__content > p {
+  max-width: 650px;
+  font-size: clamp(20px, 2.5vw, 27px);
+}
+
+/* Destination location and button */
+
+.destination-hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: larger;
+  gap: 25px;
+}
+
+
+.destination-explore-btn {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: var(--secondary-color);
+  color: var(--white-color);
+  border: transparent;
+  padding: 15px 27px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border-radius: 30px;
+}
+
+.destination-explore-btn:hover {
+  background: var(--primary-color);
+  border-color: var(--secondary-color);
+  transform: translateY(-3px);
+}
+
+.destination-explore-btn i {
+  font-size: 18px;
+}
+
+/* =====================================
+   COMMON SECTION HEADING
+===================================== */
+
+.destination-subtitle {
+  display: inline-block;
+  color: #B68B3C;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.destination-section-heading {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.destination-section-heading h2,
+.destination-overview h2 {
+  font-family: "Cormorant Infant", serif;
+  color: #062B36;
+  font-size: clamp(36px, 5vw, 52px);
+  font-weight: 600;
+  line-height: 1.1;
+  margin-bottom: 15px;
+}
+
+.destination-section-heading > p {
+  color: #777;
+  font-family: "EB Garamond", serif;
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+/* =====================================
+   OVERVIEW SECTION
+===================================== */
+
+.destination-overview {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.destination-overview h2 {
+  margin-bottom: 25px;
+}
+
+.destination-description {
+  color: #666;
+  font-family: "EB Garamond", serif;
+  font-size: 21px;
+  line-height: 1.9;
+  max-width: 700px;
+}
+
+/* =====================================
+   TRAVEL INFORMATION CARD
+===================================== */
+
+.destination-info-card {
+  background: #fff;
+  padding: 35px;
+  border: 1px solid #E8E2D7;
+  box-shadow: 0 15px 45px rgba(6, 43, 54, 0.06);
+  position: relative;
+}
+
+.destination-info-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 65px;
+  height: 4px;
+  background: #D4A64A;
+}
+
+.destination-info-card h4 {
+  font-family: "Cormorant Infant", serif;
+  font-size: 30px;
+  font-weight: 600;
+  color: #062B36;
+  margin-bottom: 25px;
+}
+
+.destination-info-item {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 17px 0;
+  border-bottom: 1px solid #F0EDE6;
+}
+
+.destination-info-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.destination-info-item > i {
+  width: 43px;
+  height: 43px;
+  min-width: 43px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #F8F3E8;
+  color: #B68B3C;
+  font-size: 19px;
+}
+
+.destination-info-item span {
+  display: block;
+  color: #999;
+  font-size: 12px;
+  margin-bottom: 5px;
+  letter-spacing: 0.4px;
+}
+
+.destination-info-item p {
+  color: #062B36;
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* =====================================
+   HIGHLIGHTS SECTION
+===================================== */
+
+.destination-highlights {
+  background: #062B36;
+  padding: 90px 0;
+}
+
+.destination-highlights .destination-section-heading h2 {
+  color: #fff;
+}
+
+.destination-highlights .destination-section-heading > p {
+  color: #C4CFCE;
+}
+
+.destination-highlights .destination-subtitle {
+  color: #D4A64A;
+}
+
+.highlight-card {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  transition: all 0.3s ease;
+}
+
+.highlight-card:hover {
+  background: rgba(255, 255, 255, 0.13);
+  border-color: #D4A64A;
+  transform: translateY(-5px);
+}
+
+.highlight-card i {
+  color: #D4A64A;
+  font-size: 21px;
+}
+
+.highlight-card h5 {
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* =====================================
+   ATTRACTIONS SECTION
+===================================== */
+
+.destination-attractions {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.attraction-card {
+  height: 100%;
+  background: #fff;
+  border: 1px solid #E8E2D7;
+  overflow: hidden;
+  transition: all 0.35s ease;
+}
+
+.attraction-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 40px rgba(6, 43, 54, 0.12);
+}
+
+.attraction-image {
+  height: 260px;
+  overflow: hidden;
+  position: relative;
+}
+
+.attraction-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.attraction-card:hover .attraction-image img {
+  transform: scale(1.08);
+}
+
+.attraction-content {
+  padding: 25px;
+}
+
+.attraction-content h5 {
+  color: #062B36;
+  font-family: "Cormorant Infant", serif;
+  font-size: 27px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.attraction-content p {
+  color: #777;
+  font-family: "EB Garamond", serif;
+  font-size: 17px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* =====================================
+   TRAVEL TIPS SECTION
+===================================== */
+
+.destination-tips {
+  padding: 90px 0;
+  background: #F1EDE3;
+}
+
+.travel-tip-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  height: 100%;
+  padding: 25px;
+  background: #fff;
+  border: 1px solid #E8E2D7;
+  transition: all 0.3s ease;
+}
+
+.travel-tip-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(6, 43, 54, 0.08);
+}
+
+.travel-tip-card i {
+  color: #B68B3C;
+  font-size: 23px;
+  margin-top: 2px;
+}
+
+.travel-tip-card p {
+  color: #666;
+  font-family: "EB Garamond", serif;
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* =====================================
+   BOTTOM CTA
+===================================== */
+
+.destination-cta {
+  padding-top: 90px;
+  padding-bottom: 90px;
+}
+
+.destination-cta-content {
+  background: var(--primary-color);
+  text-align: center;
+  padding: 75px 25px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.destination-cta-content::before,
+.destination-cta-content::after {
+  content: "";
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  border: 1px solid rgba(212, 166, 74, 0.25);
+  border-radius: 50%;
+}
+
+.destination-cta-content::before {
+  top: -100px;
+  left: -70px;
+}
+
+.destination-cta-content::after {
+  bottom: -110px;
+  right: -70px;
+}
+
+.destination-cta-content > span {
+  display: block;
+  color: #D4A64A;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.destination-cta-content h2 {
+  color: #fff;
+  font-family: "Cormorant Infant", serif;
+  font-size: clamp(35px, 5vw, 55px);
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.destination-cta-content p {
+  color: #C4CFCE;
+  font-family: "EB Garamond", serif;
+  font-size: 19px;
+  margin-bottom: 28px;
+}
+
+.destination-cta-content button {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  background: #D4A64A;
+  color: #062B36;
+  border: 1px solid #D4A64A;
+  padding: 15px 30px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 30px;
+}
+
+.destination-cta-content button:hover {
+  background: #fff;
+  border-color: #fff;
+  transform: translateY(-3px);
+}
+
+/* =====================================
+   LOADING AND ERROR
+===================================== */
+
+.destination-loading,
+.destination-error {
+  min-height: 65vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  text-align: center;
+  padding: 30px;
+}
+
+.destination-loading p {
+  color: #062B36;
+  font-size: 16px;
+}
+
+.destination-error h2 {
+  font-family: "Cormorant Infant", serif;
+  color: #062B36;
+  font-size: 36px;
+}
+
+.destination-error button {
+  background: #062B36;
+  color: #fff;
+  padding: 12px 25px;
+  border: none;
+}
+
+.destination-error button:hover {
+  background: #D4A64A;
+  color: #062B36;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 991px) {
+  .destination-details-hero .hero,
+  .destination-details-hero .hero-content,
+  .destination-details-hero .hero-image img {
+    min-height: 500px;
+  }
+
+  .destination-overview,
+  .destination-attractions {
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+
+  .destination-info-card {
+    padding: 28px;
+  }
+}
+
+@media (max-width: 767px) {
+  .destination-details-hero .hero,
+  .destination-details-hero .hero-content,
+  .destination-details-hero .hero-image img {
+    min-height: 460px;
+  }
+
+  .destination-details-hero .hero-content {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  .destination-details-hero .hero-content h1 {
+    font-size: 58px;
+  }
+
+  .destination-overview,
+  .destination-attractions {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  .destination-description {
+    font-size: 19px;
+  }
+
+  .destination-highlights,
+  .destination-tips {
+    padding: 65px 0;
+  }
+
+  .destination-info-card {
+    padding: 25px 20px;
+  }
+
+  .attraction-image {
+    height: 230px;
+  }
+
+  .destination-cta {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+
+  .destination-cta-content {
+    padding: 55px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .destination-details-hero .hero,
+  .destination-details-hero .hero-content,
+  .destination-details-hero .hero-image img {
+    min-height: 420px;
+  }
+
+  .destination-details-hero .hero-content h1 {
+    font-size: 48px;
+  }
+
+  .destination-details-hero .hero-content > p {
+    font-size: 19px;
+  }
+
+  .destination-section-heading h2,
+  .destination-overview h2 {
+    font-size: 36px;
+  }
+
+  .highlight-card,
+  .travel-tip-card {
+    padding: 20px;
+  }
+}

@@ -1,4 +1,3 @@
-import { assests } from "../../assets/assests";
 import "./destCard.css";
 import { useNavigate } from "react-router-dom";
 import { FaArrowRight } from "react-icons/fa";
@@ -11,7 +10,6 @@ export default function DestCard() {
       <div className="dest-card rounded-4 overflow-hidden">
         <div className="dest-text">
           <h2>Your Next Getaway Awaits!</h2>
-
           <p>Plan your perfect trip with Stayora.</p>
 
           <button
@@ -24,7 +22,7 @@ export default function DestCard() {
         </div>
 
         <div className="dest-image">
-          <img src={assests.hero} alt="Beautiful hotel" />
+          <img src="/images/heroImage.png" alt="Beautiful hotel" />
         </div>
       </div>
     </div>

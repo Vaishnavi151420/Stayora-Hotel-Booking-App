@@ -1,9 +1,9 @@
 import "../hotelCard/hotelcard.css";
-import { room_list, destination } from "../../assets/assests";
 import HotelDetails from "../hotelcard/HotelDetails";
 import "./hotelpage.css";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useSearchParams } from "react-router-dom";
+import { hotelApi } from "../../api/hotelApi";
 
 export default function Hotelpage() {
   const [searchParams] = useSearchParams();
@@ -11,13 +11,14 @@ export default function Hotelpage() {
   // Get booking form values
   const searchCity = searchParams.get("destination") || "";
 
-  const [data, setData] = useState(() => {
-    if (!searchCity) return room_list;
+  // Store backend data
+  const [roomList, setRoomList] = useState([]);
+  const [destination, setDestination] = useState([]);
 
-    return room_list.filter((hotel) =>
-      hotel.location.toLowerCase().includes(searchCity.toLowerCase()),
-    );
-  });
+  // Store filtered hotel data
+  const [data, setData] = useState([]);
+
+  const [loading, setLoading] = useState(true);
 
   // Store filter values
   const [formData, setFormData] = useState({
@@ -26,6 +27,36 @@ export default function Hotelpage() {
     rating: "",
     status: "",
   });
+
+  // Fetch data from backend
+  useEffect(() => {
+    fetchData();
+  }, []);
+
+  async function fetchData() {
+    try {
+      const roomResponse = await hotelApi.get("/room_list");
+      const destinationResponse = await hotelApi.get("/destinations");
+
+      setRoomList(roomResponse.data);
+      setDestination(destinationResponse.data);
+
+      // Filter hotels according to searched city
+      if (searchCity) {
+        const filteredHotels = roomResponse.data.filter((hotel) =>
+          hotel.location.toLowerCase().includes(searchCity.toLowerCase()),
+        );
+
+        setData(filteredHotels);
+      } else {
+        setData(roomResponse.data);
+      }
+    } catch (error) {
+      console.log("Error fetching hotel data:", error);
+    } finally {
+      setLoading(false);
+    }
+  }
 
   // Handle input changes
   function handleChange(event) {
@@ -39,14 +70,17 @@ export default function Hotelpage() {
   function handleSubmit(event) {
     event.preventDefault();
 
-    const result = room_list.filter((hotel) => {
+    const result = roomList.filter((hotel) => {
       const hotelPrice = Number(hotel.price.replace(/[₹,]/g, ""));
 
       return (
         (formData.city === "" ||
-          hotel.location.toLowerCase().includes(formData.city.toLowerCase())) &&
+          hotel.location
+            .toLowerCase()
+            .includes(formData.city.toLowerCase())) &&
         hotelPrice <= Number(formData.price) &&
-        (formData.rating === "" || hotel.rating >= Number(formData.rating)) &&
+        (formData.rating === "" ||
+          hotel.rating >= Number(formData.rating)) &&
         (formData.status === "" || hotel.status === formData.status)
       );
     });
@@ -63,7 +97,11 @@ export default function Hotelpage() {
       status: "",
     });
 
-    setData(room_list);
+    setData(roomList);
+  }
+
+  if (loading) {
+    return <h3 className="container mt-5">Loading hotels...</h3>;
   }
 
   return (
@@ -97,8 +135,8 @@ export default function Hotelpage() {
                 >
                   <option value="">All Cities</option>
 
-                  {destination.map((e, i) => (
-                    <option key={i} value={e.city}>
+                  {destination.map((e) => (
+                    <option key={e.city} value={e.city}>
                       {e.city}
                     </option>
                   ))}
@@ -107,11 +145,15 @@ export default function Hotelpage() {
 
               {/* Price Range */}
               <div className="mb-4">
-                <label className="form-label fw-medium">Price per night</label>
+                <label className="form-label fw-medium">
+                  Price per night
+                </label>
 
                 <div className="d-flex justify-content-between mb-2">
                   <span>₹5,000</span>
-                  <span>₹{Number(formData.price).toLocaleString("en-IN")}</span>
+                  <span>
+                    ₹{Number(formData.price).toLocaleString("en-IN")}
+                  </span>
                 </div>
 
                 <input
@@ -141,6 +183,7 @@ export default function Hotelpage() {
                         checked={formData.rating === String(rating)}
                         onChange={handleChange}
                       />
+
                       <label className="form-check-label">
                         {rating} Star & Above
                       </label>
@@ -164,7 +207,10 @@ export default function Hotelpage() {
                         checked={formData.status === status}
                         onChange={handleChange}
                       />
-                      <label className="form-check-label">{status}</label>
+
+                      <label className="form-check-label">
+                        {status}
+                      </label>
                     </div>
                   ))}
                 </div>

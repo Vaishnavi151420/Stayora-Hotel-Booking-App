@@ -1,0 +1,590 @@
+{
+  "destinations": [
+    {
+      "id": "1",
+      "city": "Bali",
+      "location": "Indonesia",
+      "img": "/images/Bali.jpg",
+      "tagline":  "Escape to Bali, where golden beaches, lush green landscapes, breathtaking temples, and tropical adventures create the perfect getaway.",
+      "description": "Bali is famous for its beautiful beaches, ancient temples, lush rice terraces and relaxing atmosphere. It is a perfect destination for nature lovers and travellers.",
+      "bestTime": "April to October",
+      "duration": "5-7 Days",
+      "budget": "₹40,000 - ₹70,000",
+      "language": "Indonesian",
+      "currency": "Indonesian Rupiah",
+      "highlights": [
+        "Beautiful tropical beaches",
+        "Traditional temples",
+        "Scenic rice terraces",
+        "Waterfalls and nature"
+      ],
+      "attractions": [
+        {
+          "name": "Uluwatu Temple",
+          "img": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=80",
+          "description": "A beautiful sea temple overlooking the Indian Ocean."
+        },
+        {
+          "name": "Tegallalang Rice Terraces",
+          "img": "https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=900&q=80",
+          "description": "Famous for its stunning green rice fields."
+        },
+        {
+          "name": "Ubud",
+          "img": "https://images.unsplash.com/photo-1530789253388-582c481c54b0?auto=format&fit=crop&w=900&q=80",
+          "description": "A cultural destination known for art, nature and peaceful surroundings."
+        }
+      ],
+      "tips": [
+        "Carry sunscreen and comfortable clothing.",
+        "Respect local customs when visiting temples.",
+        "Keep some local currency for small purchases."
+      ]
+    },
+    {
+      "id": "2",
+      "city": "Dubai",
+      "location": "United Arab Emirates",
+      "img": "/images/dubai.jpg",
+      "tagline": "Discover Dubai, a dazzling city of iconic skyscrapers, luxury shopping, golden deserts, and unforgettable experiences.",
+      "description": "Dubai is known for its impressive skyline, luxury shopping, desert adventures and beautiful beaches. It offers a memorable mix of modern attractions and traditional culture.",
+      "bestTime": "November to March",
+      "duration": "4-6 Days",
+      "budget": "₹45,000 - ₹80,000",
+      "language": "Arabic",
+      "currency": "UAE Dirham",
+      "highlights": [
+        "World-famous skyscrapers",
+        "Luxury shopping experiences",
+        "Desert safari adventures",
+        "Beautiful beaches"
+      ],
+      "attractions": [
+        {
+          "name": "Burj Khalifa",
+          "img": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80",
+          "description": "Visit the iconic skyscraper and enjoy panoramic city views."
+        },
+        {
+          "name": "Palm Jumeirah",
+          "img": "https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=900&q=80",
+          "description": "Explore the famous palm-shaped island."
+        },
+        {
+          "name": "Dubai Desert Safari",
+          "img": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=80",
+          "description": "Experience desert landscapes and traditional activities."
+        }
+      ],
+      "tips": [
+        "Dress respectfully in traditional public places.",
+        "Carry water during outdoor activities.",
+        "Book popular attractions in advance."
+      ]
+    },
+    {
+      "id": "3",
+      "city": "Paris",
+      "location": "France",
+      "img": "/images/paris.jpg",
+      "tagline":  "Fall in love with Paris, where romantic streets, timeless architecture, charming cafés, and artistic treasures create unforgettable moments.",
+      "description": "Paris is celebrated for its romantic atmosphere, iconic landmarks, art galleries, cafés and beautiful architecture.",
+      "bestTime": "April to June, September to October",
+      "duration": "4-6 Days",
+      "budget": "₹80,000 - ₹1,30,000",
+      "language": "French",
+      "currency": "Euro",
+      "highlights": [
+        "Iconic architecture",
+        "Art and museums",
+        "Romantic city experiences",
+        "French cuisine"
+      ],
+      "attractions": [
+        {
+          "name": "Eiffel Tower",
+          "img": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=80",
+          "description": "Enjoy breathtaking views from one of the world's most recognisable landmarks."
+        },
+        {
+          "name": "Louvre Museum",
+          "img": "https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=900&q=80",
+          "description": "Explore one of the world's most famous art museums."
+        },
+        {
+          "name": "Notre-Dame Cathedral",
+          "img": "https://images.unsplash.com/photo-1494587416117-f102a2ac0a8d?auto=format&fit=crop&w=900&q=80",
+          "description": "Discover the historic cathedral and its remarkable architecture."
+        }
+      ],
+      "tips": [
+        "Learn a few basic French phrases.",
+        "Use public transport to explore the city.",
+        "Keep an eye on your belongings in crowded areas."
+      ]
+    },
+    {
+      "id": "4",
+      "city": "London",
+      "location": "United Kingdom",
+      "img": "/images/london.jpg",
+      "tagline":  "Explore London, a vibrant city where royal landmarks, historic streets, world-class attractions, and modern culture come together.",
+      "description": "London brings together historic landmarks, royal heritage, world-class museums, shopping streets and diverse food experiences.",
+      "bestTime": "May to September",
+      "duration": "4-6 Days",
+      "budget": "₹90,000 - ₹1,50,000",
+      "language": "English",
+      "currency": "British Pound",
+      "highlights": [
+        "Historic royal landmarks",
+        "World-class museums",
+        "Beautiful parks",
+        "Shopping and entertainment"
+      ],
+      "attractions": [
+        {
+          "name": "Big Ben",
+          "img": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=900&q=80",
+          "description": "See the famous clock tower beside the River Thames."
+        },
+        {
+          "name": "Tower Bridge",
+          "img": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=80",
+          "description": "Visit one of London's most recognisable bridges."
+        },
+        {
+          "name": "Buckingham Palace",
+          "img": "https://images.unsplash.com/photo-1529655683826-aba9b3e77383?auto=format&fit=crop&w=900&q=80",
+          "description": "Discover the official London residence of the British monarch."
+        }
+      ],
+      "tips": [
+        "Carry an umbrella for unpredictable weather.",
+        "Use the Underground for convenient travel.",
+        "Book popular attractions ahead of time."
+      ]
+    },
+    {
+      "id": "5",
+      "city": "Malaysia",
+      "location": "Southeast Asia",
+      "img": "/images/malaysia.jpg",
+      "tagline":"Experience Malaysia, a beautiful blend of tropical islands, lush rainforests, vibrant cities, and rich cultural traditions.",
+      "description": "Malaysia offers a wonderful mix of modern cities, tropical islands, rainforests, cultural heritage and delicious food.",
+      "bestTime": "March to October, depending on the region",
+      "duration": "5-7 Days",
+      "budget": "₹35,000 - ₹65,000",
+      "language": "Malay",
+      "currency": "Malaysian Ringgit",
+      "highlights": [
+        "Beautiful tropical islands",
+        "Modern city attractions",
+        "Cultural diversity",
+        "Amazing local food"
+      ],
+      "attractions": [
+        {
+          "name": "Petronas Towers",
+          "img": "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=900&q=80",
+          "description": "Explore the famous twin skyscrapers in Kuala Lumpur."
+        },
+        {
+          "name": "Langkawi",
+          "img": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=80",
+          "description": "Enjoy beaches, island views and relaxing experiences."
+        },
+        {
+          "name": "Batu Caves",
+          "img": "https://images.unsplash.com/photo-1513415277900-a62401e19be4?auto=format&fit=crop&w=900&q=80",
+          "description": "Visit the impressive limestone caves and temple complex."
+        }
+      ],
+      "tips": [
+        "Carry light and comfortable clothing.",
+        "Try local Malaysian food.",
+        "Check regional weather before planning island visits."
+      ]
+    },
+    {
+      "id": "6",
+      "city": "Thailand",
+      "location": "Southeast Asia",
+      "img": "/images/Thailand.jpg",
+      "tagline": "Discover Thailand, where stunning beaches, crystal-clear waters, lively markets, ancient temples, and tropical adventures await.",
+      "description": "Thailand is loved for its tropical beaches, vibrant markets, historic temples, delicious cuisine and welcoming atmosphere.",
+      "bestTime": "November to February",
+      "duration": "5-7 Days",
+      "budget": "₹35,000 - ₹65,000",
+      "language": "Thai",
+      "currency": "Thai Baht",
+      "highlights": [
+        "Beautiful tropical beaches",
+        "Traditional temples",
+        "Street food and markets",
+        "Island adventures"
+      ],
+      "attractions": [
+        {
+          "name": "Phi Phi Islands",
+          "img": "https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=900&q=80",
+          "description": "Explore stunning islands surrounded by clear blue water."
+        },
+        {
+          "name": "Grand Palace",
+          "img": "https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=900&q=80",
+          "description": "Discover the historic royal complex in Bangkok."
+        },
+        {
+          "name": "Phuket",
+          "img": "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=900&q=80",
+          "description": "Enjoy beaches, island tours and lively local experiences."
+        }
+      ],
+      "tips": [
+        "Carry some Thai Baht for local purchases.",
+        "Dress respectfully when visiting temples.",
+        "Check ferry schedules before planning island trips."
+      ]
+    }
+  ],
+
+  "room_list": [
+    {
+      "id": "1",
+      "name": "Standard Single Room",
+      "hotelName": "Bali Comfort Stay",
+      "location": "Bali, Indonesia",
+      "img": "/images/room1.jpg",
+      "desc": "A cozy and affordable room with modern facilities and beautiful tropical surroundings.",
+      "rating": 4.5,
+      "reviews": 128,
+      "price": "₹10,000",
+      "status": "Available",
+      "guests": 1,
+      "beds": "1 Single Bed",
+      "roomSize": "250 sq.ft",
+      "checkIn": "1:00 PM",
+      "checkOut": "10:00 AM",
+      "amenities": ["Free Wi-Fi", "Swimming Pool", "Breakfast", "Room Service"],
+      "facilities": ["Private Bathroom", "Single Bed", "Work Desk", "Wardrobe"],
+      "address": "Seminyak, Bali, Indonesia",
+      "highlights": [
+        "Close to local cafes",
+        "Peaceful surroundings",
+        "Budget-friendly stay"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Luxury Beach Villa",
+      "hotelName": "Palm Paradise Resort",
+      "location": "Bali, Indonesia",
+      "img": "/images/room2.jpg",
+      "desc": "Experience a luxurious tropical stay with private outdoor seating and stunning beach views.",
+      "rating": 4.9,
+      "reviews": 245,
+      "price": "₹22,000",
+      "status": "Top Rated",
+      "guests": 2,
+      "beds": "1 King Bed",
+      "roomSize": "650 sq.ft",
+      "checkIn": "2:00 PM",
+      "checkOut": "11:00 AM",
+      "amenities": ["Free Wi-Fi", "Private Pool", "Spa", "Restaurant"],
+      "facilities": ["King Bed", "Ocean View", "Private Balcony", "Bathtub"],
+      "address": "Kuta, Bali, Indonesia",
+      "highlights": ["Beach access", "Private pool", "Luxury interiors"]
+    },
+    {
+      "id": "3",
+      "name": "Luxury Suite",
+      "hotelName": "Royal Garden Resort",
+      "location": "Malaysia",
+      "img": "/images/room3.jpg",
+      "desc": "A beautifully designed luxury suite with premium interiors and breathtaking garden views.",
+      "rating": 4.9,
+      "reviews": 312,
+      "price": "₹23,000",
+      "status": "Top Rated",
+      "guests": 3,
+      "beds": "1 King Bed + Sofa Bed",
+      "roomSize": "650 sq.ft",
+      "checkIn": "3:00 PM",
+      "checkOut": "12:00 PM",
+      "amenities": ["Free Wi-Fi", "Spa", "Swimming Pool", "Restaurant"],
+      "facilities": [
+        "Private Balcony",
+        "Luxury Bathroom",
+        "Garden View",
+        "Smart TV"
+      ],
+      "address": "Kuala Lumpur, Malaysia",
+      "highlights": ["Tropical garden views", "Premium spa", "Fine dining"]
+    },
+    {
+      "id": "4",
+      "name": "Deluxe City Room",
+      "hotelName": "Skyline Grand Hotel",
+      "location": "Malaysia",
+      "img": "/images/room4.jpg",
+      "desc": "A modern city hotel room featuring stylish furniture, comfortable bedding and beautiful city views.",
+      "rating": 4.7,
+      "reviews": 198,
+      "price": "₹16,000",
+      "status": "Popular",
+      "guests": 2,
+      "beds": "1 Queen Bed",
+      "roomSize": "450 sq.ft",
+      "checkIn": "2:00 PM",
+      "checkOut": "11:00 AM",
+      "amenities": ["Free Wi-Fi", "Gym", "Restaurant", "Room Service"],
+      "facilities": ["Queen Bed", "City View", "Work Desk", "Smart TV"],
+      "address": "Bukit Bintang, Kuala Lumpur, Malaysia",
+      "highlights": ["Central location", "Shopping nearby", "Modern interiors"]
+    },
+    {
+      "id": "5",
+      "name": "Deluxe Double Room",
+      "hotelName": "Grand Palace Hotel",
+      "location": "Dubai, UAE",
+      "img": "/images/room5.jpg",
+      "desc": "A spacious and elegant room with modern interiors, comfortable bedding and beautiful city views.",
+      "rating": 4.8,
+      "reviews": 245,
+      "price": "₹13,000",
+      "status": "Popular",
+      "guests": 2,
+      "beds": "1 King Bed",
+      "roomSize": "450 sq.ft",
+      "checkIn": "2:00 PM",
+      "checkOut": "11:00 AM",
+      "amenities": ["Free Wi-Fi", "Swimming Pool", "Room Service", "Smart TV"],
+      "facilities": [
+        "Private Bathroom",
+        "King Size Bed",
+        "City View",
+        "Work Desk"
+      ],
+      "address": "Downtown Dubai, Dubai, UAE",
+      "highlights": [
+        "Near tourist attractions",
+        "Complimentary breakfast",
+        "24-hour front desk"
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Premium Ocean View Room",
+      "hotelName": "Azure Beach Resort",
+      "location": "Dubai, UAE",
+      "img": "/images/room6.jpg",
+      "desc": "Enjoy stunning ocean views from this premium room with exclusive resort facilities.",
+      "rating": 4.9,
+      "reviews": 354,
+      "price": "₹19,000",
+      "status": "Top Rated",
+      "guests": 2,
+      "beds": "1 King Bed",
+      "roomSize": "520 sq.ft",
+      "checkIn": "2:00 PM",
+      "checkOut": "12:00 PM",
+      "amenities": ["Private Beach", "Infinity Pool", "Spa", "Restaurant"],
+      "facilities": ["Ocean View Balcony", "King Bed", "Bathtub", "Mini Bar"],
+      "address": "Palm Jumeirah, Dubai, UAE",
+      "highlights": ["Ocean views", "Private beach access", "Luxury resort"]
+    },
+    {
+      "id": "7",
+      "name": "Tropical Deluxe Room",
+      "hotelName": "Phuket Paradise Resort",
+      "location": "Thailand",
+      "img": "/images/room7.jpg",
+      "desc": "A relaxing tropical room with elegant interiors, comfortable bedding and beautiful beach surroundings.",
+      "rating": 4.8,
+      "reviews": 215,
+      "price": "₹14,000",
+      "status": "Popular",
+      "guests": 2,
+      "beds": "1 King Bed",
+      "roomSize": "480 sq.ft",
+      "checkIn": "2:00 PM",
+      "checkOut": "11:00 AM",
+      "amenities": [
+        "Free Wi-Fi",
+        "Swimming Pool",
+        "Beach Access",
+        "Restaurant"
+      ],
+      "facilities": ["King Bed", "Private Balcony", "Garden View", "Smart TV"],
+      "address": "Patong Beach, Phuket, Thailand",
+      "highlights": [
+        "Near the beach",
+        "Tropical surroundings",
+        "Outdoor swimming pool"
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Luxury Pool Suite",
+      "hotelName": "Bangkok Royal Stay",
+      "location": "Thailand",
+      "img": "/images/room8.jpg",
+      "desc": "An elegant suite offering premium comfort, modern facilities and a peaceful private pool experience.",
+      "rating": 4.9,
+      "reviews": 289,
+      "price": "₹21,000",
+      "status": "Top Rated",
+      "guests": 3,
+      "beds": "1 King Bed + Sofa Bed",
+      "roomSize": "700 sq.ft",
+      "checkIn": "3:00 PM",
+      "checkOut": "12:00 PM",
+      "amenities": ["Free Wi-Fi", "Private Pool", "Spa", "Gym"],
+      "facilities": ["King Bed", "Luxury Bathroom", "Lounge Area", "Smart TV"],
+      "address": "Sukhumvit, Bangkok, Thailand",
+      "highlights": ["Private pool", "Premium spa", "Central location"]
+    },
+    {
+      "id": "9",
+      "name": "Family Room",
+      "hotelName": "London Grand Residency",
+      "location": "London, UK",
+      "img": "/images/room9.jpg",
+      "desc": "A spacious family-friendly room with comfortable bedding and elegant interiors.",
+      "rating": 4.7,
+      "reviews": 198,
+      "price": "₹40,000",
+      "status": "Popular",
+      "guests": 4,
+      "beds": "2 Queen Beds",
+      "roomSize": "750 sq.ft",
+      "checkIn": "2:00 PM",
+      "checkOut": "11:00 AM",
+      "amenities": ["Free Wi-Fi", "Restaurant", "Room Service", "Gym"],
+      "facilities": ["Two Queen Beds", "Private Bathroom", "Sofa", "Smart TV"],
+      "address": "Westminster, London, UK",
+      "highlights": [
+        "Family-friendly stay",
+        "Near shopping destinations",
+        "Spacious lounge"
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Modern Studio Apartment",
+      "hotelName": "Urban Living Suites",
+      "location": "London, UK",
+      "img": "/images/room10.jpg",
+      "desc": "A modern studio apartment with stylish furniture and convenient facilities for extended stays.",
+      "rating": 4.7,
+      "reviews": 218,
+      "price": "₹15,000",
+      "status": "Available",
+      "guests": 2,
+      "beds": "1 Double Bed",
+      "roomSize": "420 sq.ft",
+      "checkIn": "3:00 PM",
+      "checkOut": "11:00 AM",
+      "amenities": ["Free Wi-Fi", "Kitchen", "Laundry", "Gym"],
+      "facilities": ["Double Bed", "Kitchenette", "Dining Table", "Work Desk"],
+      "address": "Canary Wharf, London, UK",
+      "highlights": [
+        "Fully equipped kitchenette",
+        "Ideal for extended stays",
+        "Modern interiors"
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Executive Room",
+      "hotelName": "Paris Elite Hotel",
+      "location": "Paris, France",
+      "img": "/images/room11.jpg",
+      "desc": "A stylish executive room featuring sophisticated decor, premium furnishings and a relaxing atmosphere.",
+      "rating": 4.9,
+      "reviews": 287,
+      "price": "₹23,000",
+      "status": "Top Rated",
+      "guests": 2,
+      "beds": "1 King Bed",
+      "roomSize": "500 sq.ft",
+      "checkIn": "3:00 PM",
+      "checkOut": "12:00 PM",
+      "amenities": ["Free Wi-Fi", "Business Lounge", "Gym", "Restaurant"],
+      "facilities": ["King Bed", "Work Desk", "City View", "Luxury Bathroom"],
+      "address": "Champs-Élysées, Paris, France",
+      "highlights": [
+        "Elegant city views",
+        "Business facilities",
+        "Premium dining"
+      ]
+    },
+    {
+      "id": "12",
+      "name": "Romantic Luxury Suite",
+      "hotelName": "Eiffel View Palace",
+      "location": "Paris, France",
+      "img": "/images/room12.jpg",
+      "desc": "Enjoy a romantic stay in a beautifully designed suite with elegant interiors and stunning city views.",
+      "rating": 5.0,
+      "reviews": 389,
+      "price": "₹35,000",
+      "status": "Popular",
+      "guests": 2,
+      "beds": "1 King Bed",
+      "roomSize": "700 sq.ft",
+      "checkIn": "2:00 PM",
+      "checkOut": "12:00 PM",
+      "amenities": ["Free Wi-Fi", "Spa", "Restaurant", "Room Service"],
+      "facilities": ["King Bed", "Eiffel View", "Private Balcony", "Bathtub"],
+      "address": "Near Eiffel Tower, Paris, France",
+      "highlights": [
+        "Romantic city views",
+        "Luxury interiors",
+        "Premium dining"
+      ]
+    }
+  ],
+
+  "cardFeatures": [
+    {
+      "id": 1,
+      "title": "Luxury Rooms",
+      "description": "Experience elegant interiors and exceptional comfort.",
+      "icon": "FaHotel"
+    },
+    {
+      "id": 2,
+      "title": "Swimming Pool",
+      "description": "Relax and refresh yourself in our beautiful swimming pool.",
+      "icon": "FaSwimmingPool"
+    },
+    {
+      "id": 3,
+      "title": "Fine Dining",
+      "description": "Enjoy delicious cuisines prepared by expert chefs.",
+      "icon": "FaUtensils"
+    },
+    {
+      "id": 4,
+      "title": "Free Wi-Fi",
+      "description": "Stay connected with complimentary high-speed internet.",
+      "icon": "FaWifi"
+    },
+    {
+      "id": 5,
+      "title": "Spa & Wellness",
+      "description": "Rejuvenate yourself with relaxing spa services.",
+      "icon": "FaSpa"
+    },
+    {
+      "id": 6,
+      "title": "Room Service",
+      "description": "Enjoy convenient room service whenever you need it.",
+      "icon": "FaConciergeBell"
+    }
+  ],
+  "users":[
+    
+  ]
+}

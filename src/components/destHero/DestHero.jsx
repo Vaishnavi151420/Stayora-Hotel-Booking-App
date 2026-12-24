@@ -1,7 +1,7 @@
-
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
-import { assests, destination } from "../../assets/assests";
+
+import { hotelApi } from "../../api/hotelApi";
 import { IoArrowForward } from "react-icons/io5";
 import { FaSearch } from "react-icons/fa";
 import HeroSection from "../heroSection/HeroSection";
@@ -10,7 +10,23 @@ import "./destHero.css";
 export default function Destination() {
   const [city, setCity] = useState("");
   const [suggestions, setSuggestions] = useState([]);
+  const [destination, setDestination] = useState([]);
+
   const navigate = useNavigate();
+
+  // Fetch destinations from backend
+  useEffect(() => {
+    fetchData();
+  }, []);
+
+  async function fetchData() {
+    try {
+      const response = await hotelApi.get("/destinations");
+      setDestination(response.data);
+    } catch (error) {
+      console.log("Error fetching destinations:", error);
+    }
+  }
 
   function handleChange(event) {
     const value = event.target.value;
@@ -31,7 +47,9 @@ export default function Destination() {
   function handleSearch(selectedCity) {
     if (!selectedCity.trim()) return;
 
-    navigate(`/hotel?destination=${encodeURIComponent(selectedCity.trim())}`);
+    navigate(
+      `/hotel?destination=${encodeURIComponent(selectedCity.trim())}`
+    );
   }
 
   function handleSubmit(event) {
@@ -48,7 +66,7 @@ export default function Destination() {
 
   return (
     <HeroSection
-      image={assests.desthero}
+      image="/images/heroabout.jpg"
       title="Explore Beautiful Destinations"
       description="From the golden beaches of Bali to the vibrant streets of London, explore breathtaking destinations filled with unforgettable experiences. Whether you dream of relaxing by crystal-clear waters, discovering cultural treasures, enjoying scenic landscapes, or exploring exciting city life, find the perfect destination for your next adventure. Let Stayora help you turn your travel dreams into beautiful memories."
     >
